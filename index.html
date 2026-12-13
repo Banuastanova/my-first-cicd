@@ -1,12 +1,283 @@
+
 <!DOCTYPE html>
 <html lang="az">
 <head>
     <meta charset="UTF-8">
-    <title>CI/CD Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioVerse | Biologiyanın Möcüzələri</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #071c19, #102e28);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-size: 55px;
+            color: #6ee7b7;
+            margin: 0;
+        }
+
+        header p {
+            color: #a7f3d0;
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #12332c;
+            border: 1px solid #245747;
+            border-radius: 20px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #6ee7b7;
+            box-shadow: 0 10px 30px #0005;
+        }
+
+        .emoji {
+            font-size: 45px;
+        }
+
+        .card h2 {
+            color: #6ee7b7;
+        }
+
+        .card p {
+            color: #d1e7df;
+            line-height: 1.6;
+        }
+
+        .random-section {
+            text-align: center;
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+
+        #fact {
+            background: #12332c;
+            padding: 25px;
+            border-radius: 15px;
+            font-size: 20px;
+            line-height: 1.6;
+        }
+
+        button {
+            background: #6ee7b7;
+            color: #071c19;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #34d399;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #94a3b8;
+            border-top: 1px solid #245747;
+        }
+
+        .status {
+            color: #6ee7b7;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Salam, Dünya!</h1>
-    <p>Bu mənim ilk CI/CD layihəmdir.</p>
-    <p>Version: 1.0</p>
+
+    <header>
+        <h1>🧬 BioVerse</h1>
+        <h2>Biologiyanın möcüzələrini kəşf et!</h2>
+        <p>Təbiət düşündüyündən daha qəribədir.</p>
+    </header>
+
+    <main class="container">
+
+        <div class="card">
+            <div class="emoji">🐙</div>
+            <h2>Üç ürəkli canlı</h2>
+            <p>
+                Ahtapotların üç ürəyi var.
+                Üstəlik, onların qanı mavidir!
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🪼</div>
+            <h2>Ölümsüz meduza</h2>
+            <p>
+                Turritopsis dohrnii adlı meduza
+                müəyyən şəraitdə həyat dövrünün
+                əvvəlki mərhələsinə qayıda bilir.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🧬</div>
+            <h2>Bədənindəki gizli kod</h2>
+            <p>
+                Tipik nüvəli insan hüceyrəsində
+                təxminən 2 metr uzunluğunda DNT var.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🦈</div>
+            <h2>Ağaclardan daha qədim</h2>
+            <p>
+                Köpəkbalıqlarının əcdadları
+                Yer üzündə ilk ağaclardan əvvəl
+                mövcud olublar.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🦎</div>
+            <h2>Super regenerasiya</h2>
+            <p>
+                Aksolotllar itirilmiş ayaqlarını,
+                quyruqlarını və bəzi orqan toxumalarını
+                yenidən bərpa edə bilirlər.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🐝</div>
+            <h2>Rəqs edən arılar</h2>
+            <p>
+                Bal arıları xüsusi rəqs vasitəsilə
+                digər arılara qidanın istiqamətini
+                və məsafəsini bildirirlər.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🐬</div>
+            <h2>Yarı yuxulu beyin</h2>
+            <p>
+                Delfinlər beyinlərinin bir yarımkürəsini
+                yatızdıraraq digər yarımkürəsini
+                aktiv saxlaya bilirlər.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🦋</div>
+            <h2>Ayaqları ilə dad bilən canlı</h2>
+            <p>
+                Kəpənəklərin ayaqlarında dad
+                reseptorları mövcuddur.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🍄</div>
+            <h2>Göbələklərin sirri</h2>
+            <p>
+                Göbələklər təkamül baxımından
+                bitkilərə deyil, heyvanlara
+                daha yaxındırlar.
+            </p>
+        </div>
+
+    </main>
+
+    <section class="random-section">
+
+        <h2>🎲 Təsadüfi biologiya faktı</h2>
+
+        <p id="fact">
+            Yeni fakt öyrənmək üçün düyməyə kliklə!
+        </p>
+
+        <button onclick="showFact()">
+            Yeni fakt göstər
+        </button>
+
+    </section>
+
+    <footer>
+        <p>🧬 BioVerse © 2026</p>
+        <p>Biologiya + Texnologiya + DevOps</p>
+        <p class="status">🟢 CI/CD Pipeline Active</p>
+        <p>Powered by GitHub Actions 🚀 | Version 3.0</p>
+    </footer>
+
+    <script>
+        const facts = [
+            "🐙 Ahtapotların üç ürəyi və mavi qanı var!",
+
+            "🦒 Zürafələrin də insanlar kimi 7 boyun fəqərəsi var.",
+
+            "🐦 Kolibrilər geriyə doğru uça bilirlər.",
+
+            "🐸 Bəzi qurbağalar qışda qismən donub yazda yenidən aktivləşə bilirlər.",
+
+            "🦋 Kəpənəklər ayaqları ilə dad hiss edə bilirlər.",
+
+            "🐘 Fillər insanın eşitmə həddindən aşağı tezlikli səslərlə ünsiyyət qura bilirlər.",
+
+            "🦦 Dəniz samurları qabıqlı canlıları açmaq üçün daşlardan istifadə edirlər.",
+
+            "🧠 İnsan beyni istirahət zamanı bədənin enerji sərfiyyatının təxminən 20%-ni istifadə edir.",
+
+            "🦠 İnsan bədənində trilyonlarla mikroorqanizm yaşayır.",
+
+            "🐌 Bəzi ilbizlərin minlərlə mikroskopik dişəbənzər strukturu var.",
+
+            "🐦 Qarğalar insan üzlərini tanıya və uzun müddət yadda saxlaya bilirlər.",
+
+            "🌱 Bitkilər kimyəvi siqnallar vasitəsilə ətraf mühitə reaksiya verirlər."
+        ];
+
+        let lastIndex = -1;
+
+        function showFact() {
+            let index;
+
+            do {
+                index = Math.floor(Math.random() * facts.length);
+            } while (index === lastIndex);
+
+            lastIndex = index;
+
+            document.getElementById("fact").textContent =
+                facts[index];
+        }
+    </script>
+
 </body>
 </html>
